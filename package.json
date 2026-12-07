@@ -16,7 +16,7 @@
   "dependencies": {
     "@opentelemetry/api-logs": "^0.223.0",
     "@opentelemetry/auto-instrumentations-node": "^0.83.1",
-    "@opentelemetry/exporter-logs-otlp-http": "^0.301.2",
+    "@opentelemetry/exporter-logs-otlp-http": "^0.302.0",
     "@opentelemetry/exporter-metrics-otlp-http": "^0.301.2",
     "@opentelemetry/exporter-trace-otlp-http": "^0.301.2",
     "@opentelemetry/sdk-logs": "^3.1.1",
